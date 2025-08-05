@@ -1,3 +1,73 @@
+Set my keybindings
+---------------------
+gsettings set org.gnome.desktop.interface enable-animations false & \
+gsettings set org.gnome.desktop.interface enable-hot-corners false & \
+gsettings set org.gnome.shell.app-switcher current-workspace-only true & \
+gsettings set org.gnome.shell.window-switcher current-workspace-only true & \
+
+gsettings set org.gnome.desktop.wm.preferences num-workspaces 6 & \
+
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-1 '["<Super>1"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-2 '["<Super>2"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-3 '["<Super>3"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-4 '["<Super>4"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-5 '["<Super>5"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-6 '["<Super>6"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-7 '["<Super>7"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-8 '["<Super>8"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-9 '["<Super>9"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-10 '["<Super>0"]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-11 '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-12 '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-last '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-left '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-right '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-up '[]' & \
+
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-1 '["<Super><Shift>1"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-2 '["<Super><Shift>2"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-3 '["<Super><Shift>3"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-4 '["<Super><Shift>4"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-5 '["<Super><Shift>5"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-6 '["<Super><Shift>6"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-7 '["<Super><Shift>7"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-8 '["<Super><Shift>8"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-9 '["<Super><Shift>9"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-10 '["<Super><Shift>0"]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-11 '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-12 '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-down '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-last '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-left '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-right '[]' & \
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-up '[]' & \
+
+gsettings set org.gnome.shell.keybindings open-new-window-application-1 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-2 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-3 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-4 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-5 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-6 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-7 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-8 '[]' & \
+gsettings set org.gnome.shell.keybindings open-new-window-application-9 '[]' & \
+
+gsettings set org.gnome.shell.keybindings switch-to-application-1 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-2 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-3 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-4 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-5 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-6 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-7 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-8 '[]' & \
+gsettings set org.gnome.shell.keybindings switch-to-application-9 '[]' & \
+
+
+
+
+
+
 1. Set workspaces fixed to 4: Settings > Desktop > Workspaces > [X] Fixed number of workspaces
 
 4. Install Gnome Extensions Manager: sudo apt install gnome-shell-extension-manager
@@ -25,9 +95,15 @@ rm -f ~/.themes/master.zip
 
 Installed extensions
 ------------------------------------
+sudo apt install pipx -y
+pipx ensurepath
+pipx install gnome-extensions-cli --system-site-packages
+gext install disable-workspace-switcher-overlay@cleardevice space-bar@luchrioh
+
+
 - User Themes by fmuellner
-- Space Bar by luchrioh
-- Just Perfection by JustPerfection
+- Space Bar by luchrioh	(space-bar@luchrioh)
+- Disable workspace switcher overlay GNOME Shell 45, 46, 47, 48 by cleardevice (disable-workspace-switcher-overlay@cleardevice)
 
 
 
@@ -40,6 +116,9 @@ dconf dump /org/gnome/shell/extensions/ > gnome-ext-settings.dconf
 Load extensions configuration
 --------------------------------
 dconf load /org/gnome/shell/extensions/ < gnome-ext-settings.dconf
+
+
+
 
 
 
